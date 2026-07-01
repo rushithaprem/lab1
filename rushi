@@ -1,0 +1,8 @@
+mkdir project1
+cd project 1
+git init
+git remote add origin (url)
+echo"Hello">abc.txt
+git add .
+git commit -m "initial commit"
+git push origin master
